@@ -1,0 +1,6 @@
+{
+  "name": "Compare Anything",
+  "description": "AI-powered comparison and decision assistant for comparing anything with in-depth analysis, scores, and context-aware recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
